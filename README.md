@@ -1,2 +1,2 @@
-# projects
-All projects I have made
+# Projects
+All projects I have made is saved here
